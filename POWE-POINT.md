@@ -1,1 +1,2 @@
-Welcome to the nauka1 wiki!
+
+WZORZEC SLAJDÓW - wstaw układ- wstaw symbol zastępczy- 
