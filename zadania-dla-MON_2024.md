@@ -1,0 +1,1 @@
+P. Kupidura co środę raport.
