@@ -1,1 +1,0 @@
-P. Kupi...... co środę raport.
