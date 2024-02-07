@@ -1,1 +1,1 @@
-P. Kupidura co środę raport.
+P. Kupi...... co środę raport.
