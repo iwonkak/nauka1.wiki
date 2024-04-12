@@ -3,3 +3,4 @@ dziękuję za przypomnienie. W załączeniu zapotrzebowania. Aby w przyszłości
 1. zeskanować i przesłać do Monika Stachra
 2. Wpisać do exela
 3. Zanieść do Lucyny
+4. Wpisać godziny do zeszytu
