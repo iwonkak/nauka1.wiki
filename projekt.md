@@ -1,3 +1,3 @@
-Etap 1
+**Etap 1**
 Wydrukować 2 razy pismo przewodnie, a wniosek raz dwustronnie i proszę o procedowanie, czyli podpis MZ na piśmie na dole i na wniosku i dalej do dyrektora. Na piśmie przewodnim dokleić karteczkę (na wszelki wypadek), że podpisuje prorektor ds. naukowych. Po podpisaniu przez prorektora zadzwoni ktoś z działu naukowego, że pismo z wnioskiem jest do odebrania. Pismo wraz z wnioskiem zeskanować i włożyć do EZD jako załącznik i założyć korespondencję. Oryginał pisma i wniosek włożyć do koperty i napisać na niej ołówkiem numer koperty z założonej korespondencji i zanieść do Darka do kancelarii. Skan zapisać i wydrukować do segregatora wraz z drugim egz. pisma (tam gdzie jest dużo podpisów).
-Pozdrawiam
+
