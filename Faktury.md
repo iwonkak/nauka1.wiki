@@ -8,3 +8,4 @@ W przypadku gdy faktura brutto jest policzona netto
 - karta niezgodności
 - rozpiać wszystkie pozycje
 - zrobić kartę niezgodności i wersję elektroniczną 
+100 ITU - pieniądze na konto
