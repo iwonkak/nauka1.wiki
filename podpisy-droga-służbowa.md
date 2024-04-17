@@ -1,0 +1,1 @@
+WItu jeżeli w wersji elektronicznej podpisane dokumenty to wór=wczas do Biura Rektora
