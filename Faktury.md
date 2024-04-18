@@ -9,3 +9,8 @@ W przypadku gdy faktura brutto jest policzona netto
 - rozpiać wszystkie pozycje
 - zrobić kartę niezgodności i wersję elektroniczną 
 100 ITU - pieniądze na konto
+Faktura dotycząsa zbijaków
+ 1. Opisać fakturę, która została wystawiona z kartą niezgodności
+2. Załączniki skserować przed daniem do Lucyny
+3. Dołączyć kartkę na fakturze - **proszę o ksero** i zwrot do mnie
+4. Lucyna
