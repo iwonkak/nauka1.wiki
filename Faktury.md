@@ -2,6 +2,8 @@
 Fakturę - ksero - Pan Boż...
 2. Na fakturze przypiąć karteczkę - Poszę o ksero faktury, przed daniem faktury do Pana Boż..
 3. Koszty pośrednie - Boż..., dziekan
+4. Jeżeli jest praca netto to z czego finansować tą pracę, czy można wziąć z pracy 
+5. Helios robią przetargi
 
 W przypadku gdy faktura brutto jest policzona netto
 - brutto = netto
