@@ -1,7 +1,7 @@
 1. Faktuę opisujmy z czyjego konta i oddajemy do P. Boż....
 Fakturę - ksero - Pan Boż...
 2. Na fakturze przypiąć karteczkę - Poszę o ksero faktury, przed daniem faktury do Pana Boż..
-
+3. Koszty pośrednie - Boż..., dziekan
 
 W przypadku gdy faktura brutto jest policzona netto
 - brutto = netto
