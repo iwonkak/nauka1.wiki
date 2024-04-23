@@ -4,6 +4,8 @@ Fakturę - ksero - Pan Boż...
 3. Koszty pośrednie - Boż..., dziekan
 4. Jeżeli jest praca netto to z czego finansować tą pracę, czy można wziąć z pracy 
 5. Helios robią przetargi
+6. Jeżeli przyjdą 2 rzeczy w różnych terminach - napisać na 2 fakturze, że kopia faktury, pełną fakturę opłacono
+
 
 W przypadku gdy faktura brutto jest policzona netto
 - brutto = netto
