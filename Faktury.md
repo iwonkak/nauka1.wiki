@@ -15,6 +15,7 @@ Faktura dotycząsa zbijaków
 3. Dołączyć kartkę na fakturze - **proszę o ksero** i zwrot do mnie
 4. Lucyna
 
+
 Szanowni Państwo,
 uprzejmie przypominam o obowiązku weryfikacji faktur na zgodność z zamówieniami (i odwrotnie), niezwłocznie po ich otrzymaniu.
 
