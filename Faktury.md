@@ -14,3 +14,13 @@ Faktura dotycząsa zbijaków
 2. Załączniki skserować przed daniem do Lucyny
 3. Dołączyć kartkę na fakturze - **proszę o ksero** i zwrot do mnie
 4. Lucyna
+
+Szanowni Państwo,
+uprzejmie przypominam o obowiązku weryfikacji faktur na zgodność z zamówieniami (i odwrotnie), niezwłocznie po ich otrzymaniu.
+
+W przypadku m.in. jednostek miar korektę powinien wprowadzić wystawca faktury poprzez fakturę korygującą.
+Ponownie zatem podkreślam, jak ważne jest dopytanie wykonawcy przed przesłaniem zamówienia do akceptacji, czy na fakturze zachowa nazwy i jednostki miary planowane do wpisania w zamówienie. 
+
+Ponadto proszę, aby:
+1) przy wpisie "fakturę otrzymałem" umieszczać czytelne imię i nazwisko;
+2) w przypadku faktur z obcojęzycznymi nazwami asortymentu, dołączać do nich karty niezgodności lub uzyskać od wykonawców fakturę w j. polskim.- Boż
