@@ -1,5 +1,6 @@
 Program UiEaŚB 24 25 kier. miechatronika do uzgodnienia 
-Szanowne Panie,
+
+e-mail Szanowne Panie,
 Zmiany dokonano przeze mnie w programie (.doc) jako skutek uzgodnień z P-4 (zmienione nazwy przedmiotów):
 Uzbrojenie i elektronika
 C.IV.14. Eksploatacja sprzętu uzbrojenia
