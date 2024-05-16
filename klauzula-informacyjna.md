@@ -1,2 +1,2 @@
-1. sprawdzić klauzulę
+1. sprawdzić klauzulę - Inspekt. Katarzyna Jabłońs...- 
 2. Umowa o zachowaniu poufności - umowa trójstronna między WA.., WIT..,FB - wysyłka do NCB....
