@@ -1,3 +1,5 @@
+
+koszty chemii - W Furm...- pod kontem podpisuje się Pan Kędziersk...
 501 100 ITU - podawać kwotę Panu Boż... - bieżąca działalność, święto altyleri, wyjazdy naukowe, 
 521.. - koszty pośrednie, podróże, 
 461 01 - podróże krajowe
