@@ -1,4 +1,7 @@
-501 100 ITU - podawać kwotę Panu Boż...
+501 100 ITU - podawać kwotę Panu Boż... - bieżąca działalność, święto altyleri, wyjazdy naukowe, 
+521.. - koszty pośrednie, podróże, 
+461 01 - podróże krajowe
+461 02 - podróże zagraniczne
 
 
 1. Faktuę opisujmy z czyjego konta i oddajemy do P. Boż....
