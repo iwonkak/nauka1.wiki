@@ -1,2 +1,2 @@
-1. sprawdzić klauzulę - Inspekt. Katarzyna Jabłońs...- 
+1. sprawdzić klauzulę - uzgodanienia w EZD muszą być - podpis elektroniczny musi być, Inspekt. Katarzyna Jabłońs...- 
 2. Umowa o zachowaniu poufności - umowa trójstronna między WA.., WIT..,FB - wysyłka do NCB....
