@@ -1,0 +1,1 @@
+Po uzupełnieniu danych w decyzji, trzeba ją wydrukować. Na rewersie musi być podpis kierownika zakładu, który będzie zastępowany i wraz z metryką i teczką aktu prawnego (też do uzupełnienia) zanieść do Renatki. Wersje elektroniczne tych dokumentów przesłać do Darka z kancelarii lub do tej osoby, która Go zastępuje. 
