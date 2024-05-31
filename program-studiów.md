@@ -1,0 +1,1 @@
+program-chudy-departament szkolnictwa woj. - arkusze uzgodnień (spływają do nas musimy uzupełniać program studiów) - jak damy wszystkie arkusze to wtedy do kierownika i do  senatu, który uzgadnia plan studiów
