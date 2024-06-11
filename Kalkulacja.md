@@ -1,3 +1,19 @@
+KALKULACJA
+1. Wpisujemy kwoty tylko w żółte pola
+2. Wpisujemy kwotę brutto 
+3. Z kosztów bezosobowych odejmujemy lub dodajemy na materiały (materiały nie ruszmy, bo to białe pole)
+4. Osobowe to pensje
+5. Bezosobowe to umowy o dzieło
+6. KPWA 5%
+7. KP 10%
+8. VAT - 23%
+
+
+
+
+
+
+
 Do każdej pracy- kalkulacja - 8hx160 zł ( widełki cenowe od 160 zł), WORKS11 - opinia ekspertyza.                            
 Kalkulacja
 1. Wpisujemy cenę brutto
@@ -10,3 +26,5 @@ Ile będzie to trwał?
 Ile będzie na wynagrodzenie?
 Koszty pośrednie, bezpośrednie
 Materiały- papier
+
+
