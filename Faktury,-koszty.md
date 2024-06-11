@@ -1,3 +1,6 @@
+konto 501, 521 wziąć od pracownika nr konta i przelewać pieniądze z delegacji na konto pracownika a nie wypłata z kasy i na odwrocie delegacji wykasować kwituję odbiór
+
+
 1. Faktury można w razie konieczności zanieść do pok 8. jak pilna data płatności, jak nie to do Dar....
 
 koszty chemii - W Furm...- pod kontem podpisuje się Pan Kędziersk...
