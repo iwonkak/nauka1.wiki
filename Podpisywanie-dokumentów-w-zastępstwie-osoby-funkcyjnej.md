@@ -1,4 +1,4 @@
-Podpisywanie dokumentów w zastępstwie osoby funkcyjnej, może nastąpić tylko po wydaniu stosownej decyzji przez Dziekana WML.
+Podpisywanie dokumentów w zastępstwie osoby funkcyjnej, może nastąpić tylko po wydaniu stosownej decyzji przez Dziek... WML.
 
 W takim przypadku osoba zastępująca podpisuje jak poniżej (przykład dla zastępowania kierownika zakładu):
 
@@ -29,8 +29,8 @@ Zastępujący NIE ma prawa używać pieczątki osoby zastępowanej.
 
 Ponadto, jeżeli na druku znajduje się miejsce na podpis Pracodawcy, to jest nim:
 
-1.	Dla nauczycieli – Rektor WAT
-2.	Dla nie nauczycieli – Kanclerz WAT (na podstawie pełnomocnictwa)
+1.	Dla nauczycieli – Rek... WAT
+2.	Dla nie nauczycieli – Kancl... WAT (na podstawie pełnomocnictwa)
 
 
 
