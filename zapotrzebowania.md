@@ -1,3 +1,6 @@
+Dokleić na zapotrzebowaniu karteczkę - Zapotrzebowania dla Lucyny.
+Skan wysłany do P. Stachyny
+
 1. Kalkulacja kosztów, na której jest nr kursu - musimy poszukać kursu na zapotrzebowaniach
 2. Pan Kije...- wypełnia sam
 3. Pan Boż, Kupi, Marcin- brak etatu dydaktycznego
